@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "isthisprojectsafe": {
+      "type": "http",
+      "url": "https://isthisprojectsafe.com/mcp"
+    }
+  }
+}

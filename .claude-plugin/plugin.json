@@ -1,0 +1,11 @@
+{
+  "name": "is-this-project-safe",
+  "version": "1.0.0",
+  "description": "Looks up the public security report of a GitHub repository or agent skill before you install it. A skill and an MCP server, read only, with no account and no key.",
+  "author": { "name": "IsThisProjectSafe?", "url": "https://isthisprojectsafe.com" },
+  "homepage": "https://isthisprojectsafe.com/en/agents",
+  "privacyPolicyUrl": "https://isthisprojectsafe.com/en/terms",
+  "repository": "https://github.com/isthisprojectsafe/isthisprojectsafe",
+  "license": "MIT",
+  "keywords": ["security", "github", "skills", "mcp", "supply-chain"]
+}

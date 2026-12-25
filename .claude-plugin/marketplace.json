@@ -1,0 +1,12 @@
+{
+  "name": "isthisprojectsafe",
+  "description": "Security reports of GitHub repositories and AI agent skills, for your agent to read before it installs them.",
+  "owner": { "name": "IsThisProjectSafe?" },
+  "plugins": [
+    {
+      "name": "is-this-project-safe",
+      "source": "./",
+      "description": "Looks up the public security report of a GitHub repository or agent skill before you install it. A skill and an MCP server, read only, with no account and no key."
+    }
+  ]
+}
